@@ -1,0 +1,188 @@
+.home-route-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.home-body-content {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.home-hero-section {
+  background-color: #f1f5f9;
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 40px;
+}
+
+.hero-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #475569;
+  margin: 0;
+  max-width: 680px;
+  line-height: 1.6;
+}
+
+.mobile-find-books-btn-container {
+  display: none;
+  margin-top: 20px;
+}
+
+.find-books-button,
+.find-books-desktop-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.find-books-button:hover,
+.find-books-desktop-btn:hover {
+  background-color: #0369a1;
+}
+
+.top-rated-section {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.top-rated-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.top-rated-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+.slider-container {
+  padding: 0 8px;
+}
+
+.top-rated-book-card {
+  padding: 8px;
+  outline: none;
+}
+
+.top-rated-book-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.top-rated-book-link:hover {
+  transform: translateY(-4px);
+}
+
+.top-rated-book-cover {
+  width: 140px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+  margin-bottom: 12px;
+}
+
+.top-rated-book-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 4px 0;
+  max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-rated-book-author {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  margin: 0;
+  max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media screen and (max-width: 768px) {
+  .home-body-content {
+    padding: 16px;
+  }
+
+  .home-hero-section {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+
+  .hero-heading {
+    font-size: 26px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .mobile-find-books-btn-container {
+    display: block;
+  }
+
+  .find-books-desktop-btn {
+    display: none;
+  }
+
+  .top-rated-section {
+    padding: 20px 16px;
+  }
+
+  .top-rated-heading {
+    font-size: 20px;
+  }
+
+  .top-rated-book-cover {
+    width: 110px;
+    height: 160px;
+  }
+}
