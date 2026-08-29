@@ -71,7 +71,7 @@ const LoginPage = () => {
           <div className="login-logo-container">
             <div className="login-logo-brand">
               <img
-                src="https://assets.ccbp.in/frontend/react-js/book-hub-img.png"
+                src="/logo-img.jpg"
                 alt="login website logo"
                 className="login-website-logo"
               />

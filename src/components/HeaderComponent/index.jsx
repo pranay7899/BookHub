@@ -30,7 +30,7 @@ const HeaderComponent = () => {
         <div className="header-logo-container">
           <Link to="/" onClick={closeMobileMenu} className="header-logo-link">
             <img
-              src="https://assets.ccbp.in/frontend/react-js/book-hub-img.png"
+              src="/logo-img.jpg"
               alt="website logo"
               className="header-website-logo"
             />
